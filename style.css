@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: 'Bebas Neue', cursive;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: rgb(244, 244, 244);
+  height: 100vh;
+  background-image: url("background.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.profile>img {
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+}
+
+.profile>p {
+  font-size: 1.8em;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #fff;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+.profile>o {
+  font-size: 1.8em;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #424242;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+
+.link {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.link>a {
+    background-color: #efefef;
+    text-decoration: none;
+    border: none;
+    text-align: center;
+    font-size: 24px;
+    border-radius: 25px;
+    margin: 5px 10px;
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #424242;
+    box-shadow: -6px -6px 10px #f9f9f9,
+                6px 6px 10px #00000026;
+}
+
+
+.link>a:hover {
+  background-color: azure;
+ box-shadow: 2x 2px 2px #f9f9f9,
+           -2px -2px 2px #00000026;
+}
+
+.footer {
+  text-align: center;
+}
+
+.footer>i {
+  color: white;
+  font-size: 20px;
+}
